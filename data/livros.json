@@ -1,0 +1,4 @@
+[
+  { "id": 1, "titulo": "Clean Code", "autor": "Robert C. Martin", "ano": 2008, "disponivel": true },
+  { "id": 2, "titulo": "O Senhor dos Anéis", "autor": "J.R.R. Tolkien", "ano": 1954, "disponivel": true }
+]
